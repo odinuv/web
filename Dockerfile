@@ -13,10 +13,13 @@ RUN mkdir /root/.ssh && \
     chmod 700 /root/.ssh && \
     ssh-keyscan ftp.web4u.cz > /root/.ssh/known_hosts
 
+RUN gem update --system 4.1.2 \
+    && gem install bundler --version 4.1.2 --no-document
+
 COPY Gemfile Gemfile.lock /code/
 WORKDIR /code
 
-RUN bundle install
+RUN bundle _4.1.2_ install
 
 ENV LANG C.UTF-8
 ENV LANGUAGE C.UTF-8
