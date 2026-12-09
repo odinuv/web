@@ -1,4 +1,4 @@
-FROM ruby:3.2
+FROM ruby:4.1
 
 RUN apt-get update -q \
     && apt-get install -y --no-install-recommends \
