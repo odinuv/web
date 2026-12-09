@@ -28,7 +28,6 @@ sass:
 
 plugins:
   - jekyll-sitemap
-  - jekyll-redirect-from
   - jekyll_html_truncatewords
 
 collections:
