@@ -290,7 +290,7 @@ PLATFORMS
 
 DEPENDENCIES
   github-pages
-  jekyll_html_truncatewords (~> 0.1.2)
+  jekyll_html_truncatewords
   webrick
 
 BUNDLED WITH
